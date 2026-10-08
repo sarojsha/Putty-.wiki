@@ -9,3 +9,13 @@
 
 #  Create directory
 <img width="659" height="317" alt="image" src="https://github.com/user-attachments/assets/fd460ef9-1d3b-4037-bc42-aecd7288e66b" />
+
+# create an empty file
+<img width="385" height="104" alt="image" src="https://github.com/user-attachments/assets/18cd3ea3-29d2-4d73-9c17-f7974f5b79f6" />
+
+# Edit emply file
+
+<img width="1049" height="464" alt="image" src="https://github.com/user-attachments/assets/47a3d9ac-de7c-47c3-aadb-298aedb4e5a8" />
+<img width="622" height="726" alt="image" src="https://github.com/user-attachments/assets/5e73601b-37ce-41d3-bd09-ee96d737f8c8" />
+
+
