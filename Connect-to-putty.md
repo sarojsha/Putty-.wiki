@@ -18,4 +18,8 @@
 <img width="1049" height="464" alt="image" src="https://github.com/user-attachments/assets/47a3d9ac-de7c-47c3-aadb-298aedb4e5a8" />
 <img width="622" height="726" alt="image" src="https://github.com/user-attachments/assets/5e73601b-37ce-41d3-bd09-ee96d737f8c8" />
 
+# Read sourav.txt  file
+<img width="481" height="112" alt="image" src="https://github.com/user-attachments/assets/3bb04d5f-7b17-40da-8eaa-63e82799a0b8" />
+
+
 
