@@ -24,5 +24,7 @@
 # Copy sourav.txt file to sourav1.txt
 <img width="672" height="231" alt="image" src="https://github.com/user-attachments/assets/7ff077c5-bfe7-4bdc-a05b-228e30aa8150" />
 
+# To check file and directory  list
 
+<img width="779" height="266" alt="image" src="https://github.com/user-attachments/assets/064451c9-a8f3-485f-a344-267873307098" />
 
