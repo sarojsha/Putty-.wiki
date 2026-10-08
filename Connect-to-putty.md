@@ -32,5 +32,19 @@
 
 <img width="660" height="93" alt="image" src="https://github.com/user-attachments/assets/266773a8-b62f-4557-8d2d-31c1669a08fd" />
 
+# To remove directory 
+<img width="964" height="187" alt="image" src="https://github.com/user-attachments/assets/1cdc1a5a-0bbf-4e1f-9a04-4f0f02665f80" />
+
+
+# To remove empty directory
+
+<img width="929" height="185" alt="image" src="https://github.com/user-attachments/assets/c1f36183-9e98-4c41-95f7-83941977c8e4" />
+
+
+
+
+
+
+
 
 
