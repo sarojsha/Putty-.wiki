@@ -21,5 +21,8 @@
 # Read sourav.txt  file
 <img width="481" height="112" alt="image" src="https://github.com/user-attachments/assets/3bb04d5f-7b17-40da-8eaa-63e82799a0b8" />
 
+# Copy sourav.txt file to sourav1.txt
+<img width="672" height="231" alt="image" src="https://github.com/user-attachments/assets/7ff077c5-bfe7-4bdc-a05b-228e30aa8150" />
+
 
 
